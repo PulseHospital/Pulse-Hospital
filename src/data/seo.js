@@ -24,9 +24,10 @@ export function legacyRedirects() {
   return list;
 }
 
-// Public address of the live site. Change this if the site moves
-// (e.g. to a custom domain); canonical links and the sitemap use it.
-export const SITE_URL = 'https://bluenovatechin.github.io/Pulse-Hospital/';
+// Public address of the live site. Canonical links, Open Graph tags,
+// JSON-LD structured data, robots.txt and sitemap.xml all use this.
+export const SITE_URL = 'https://pulsehospitalmodasa.com/';
+const DATE_MODIFIED = '2026-12-07T11:10:00+05:30';
 
 const BRAND = 'Pulse Hospital & I.C.U, Modasa';
 
@@ -386,7 +387,7 @@ function breadcrumbs(items) {
 export function jsonLdFor(page, param) {
   const { title, description } = getPageMeta(page, param);
   const url = SITE_URL + pagePath(page, param);
-  const dateModified = '2026-10-24T12:00:00+05:30';
+  const dateModified = DATE_MODIFIED;
 
   const graph = [
     hospital(),
@@ -507,12 +508,12 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').repl
 /**
  * Everything between <!--seo:start--> and <!--seo:end--> in index.html:
  * title, description, robots, canonical, share tags, structured data and
- * a preload for the hero photo. `base` is the site's sub-path ("/Pulse-Hospital/").
+ * a preload for the hero photo. `base` is the site's root path ("/").
  */
 export function seoHead({ page, param }, base = '/') {
   const { title, description, noindex } = getPageMeta(page, param);
   const url = SITE_URL + pagePath(page, param);
-  const dateModified = '2026-10-24T12:00:00+05:30';
+  const dateModified = DATE_MODIFIED;
   const n = !param && HERO_PHOTO[page];
   const photo = (w) => `${base}photos/gallery-${n}${w ? `-${w}` : ''}.webp`;
   const preload = n

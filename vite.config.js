@@ -47,8 +47,7 @@ function seoHeadPlugin() {
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), seoHeadPlugin()],
-  // Served from / locally or on Vercel. `npm run deploy` builds with
-  // --base=/Pulse-Hospital/ for https://bluenovatechin.github.io/Pulse-Hospital/
+  // Served from / for https://pulsehospitalmodasa.com/ (and locally)
   base: '/',
   server: {
     port: 5173,

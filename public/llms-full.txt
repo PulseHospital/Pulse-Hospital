@@ -9,18 +9,18 @@
 - Emergency, ICU, dialysis, laboratory and pharmacy: open 24 hours, every day
 - OPD: Mon – Sat · 09:00 AM – 01:30 PM & 04:30 PM – 08:00 PM
 - Map: https://maps.google.com/?q=City+Centre+Shamlaji+Road+Modasa+Gujarat
-- Website: https://bluenovatechin.github.io/Pulse-Hospital/
+- Website: https://pulsehospitalmodasa.com/
 
 ## Main pages
-- [Doctors](https://bluenovatechin.github.io/Pulse-Hospital/doctors): 6 doctors with OPD timings
-- [Departments](https://bluenovatechin.github.io/Pulse-Hospital/departments): Critical Care & ICU, General & Internal Medicine, Heart & Cardio-Metabolic Care, Chest & Pulmonology, Kidney Care & Dialysis, Liver & Stomach (Gastro), Brain & Stroke Care, Emergency, Trauma & Poisoning, Surgery
-- [Facilities](https://bluenovatechin.github.io/Pulse-Hospital/facilities): ICU, emergency, dialysis, CT scan, laboratory, operation theatres, rooms and more
-- [Intensive Care Unit (ICU)](https://bluenovatechin.github.io/Pulse-Hospital/facilities/icu): 30-bed comprehensive critical care unit comprising 15 ICCU beds, 7 MICU beds, 7 SICU beds and 1 isolation bed with ventilators and central monitoring.
-- [Emergency & Trauma](https://bluenovatechin.github.io/Pulse-Hospital/facilities/emergency): A casualty desk with an immediate doctor response for accidents, poisoning, snakebite, burns, stroke and high fever.
-- [24x7 Dialysis Unit](https://bluenovatechin.github.io/Pulse-Hospital/facilities/dialysis): Emergency and scheduled haemodialysis, supported by high-grade dialysis machines and a dedicated RO water purification plant.
-- [In-House CT Scan](https://bluenovatechin.github.io/Pulse-Hospital/facilities/ct): Modasa CT Scan Centre on the same premises with high-precision gantry and technician workstation, requiring zero transfer delay.
-- [Book an appointment](https://bluenovatechin.github.io/Pulse-Hospital/book-appointment): choose a doctor, day and time; the request is sent on WhatsApp
-- [Contact and directions](https://bluenovatechin.github.io/Pulse-Hospital/contact)
+- [Doctors](https://pulsehospitalmodasa.com/doctors): 6 doctors with OPD timings
+- [Departments](https://pulsehospitalmodasa.com/departments): Critical Care & ICU, General & Internal Medicine, Heart & Cardio-Metabolic Care, Chest & Pulmonology, Kidney Care & Dialysis, Liver & Stomach (Gastro), Brain & Stroke Care, Emergency, Trauma & Poisoning, Surgery
+- [Facilities](https://pulsehospitalmodasa.com/facilities): ICU, emergency, dialysis, CT scan, laboratory, operation theatres, rooms and more
+- [Intensive Care Unit (ICU)](https://pulsehospitalmodasa.com/facilities/icu): 30-bed comprehensive critical care unit comprising 15 ICCU beds, 7 MICU beds, 7 SICU beds and 1 isolation bed with ventilators and central monitoring.
+- [Emergency & Trauma](https://pulsehospitalmodasa.com/facilities/emergency): A casualty desk with an immediate doctor response for accidents, poisoning, snakebite, burns, stroke and high fever.
+- [24x7 Dialysis Unit](https://pulsehospitalmodasa.com/facilities/dialysis): Emergency and scheduled haemodialysis, supported by high-grade dialysis machines and a dedicated RO water purification plant.
+- [In-House CT Scan](https://pulsehospitalmodasa.com/facilities/ct): Modasa CT Scan Centre on the same premises with high-precision gantry and technician workstation, requiring zero transfer delay.
+- [Book an appointment](https://pulsehospitalmodasa.com/book-appointment): choose a doctor, day and time; the request is sent on WhatsApp
+- [Contact and directions](https://pulsehospitalmodasa.com/contact)
 
 ## Doctors
 
@@ -31,8 +31,8 @@
 - Experience: 14+ Years
 - Treats: General Medicine, Diabetes & Thyroid, Hypertension, ICU Care
 - OPD: Mon - Sat (09:00 AM - 01:00 PM & 04:30 PM - 07:30 PM)
-- Photo: https://bluenovatechin.github.io/Pulse-Hospital/doctors/dr-dipesh-patel.webp
-- Profile: https://bluenovatechin.github.io/Pulse-Hospital/doctors/dr-dipesh-patel
+- Photo: https://pulsehospitalmodasa.com/doctors/dr-dipesh-patel.webp
+- Profile: https://pulsehospitalmodasa.com/doctors/dr-dipesh-patel
 
 ### Dr. Naimuddin N. Kazi (ડૉ. નઈમુદ્દીન એન. કાઝી)
 - Qualification: MD (Medicine), B.J. Medical College, Ahmedabad
@@ -41,8 +41,8 @@
 - Experience: 16+ Years
 - Treats: Diabetes & Thyroid, Hypertension (BP), Infectious Diseases, Liver & Renal Health, Intensive Care
 - OPD: Mon - Sat (09:30 AM - 01:30 PM & 05:00 PM - 08:00 PM)
-- Photo: https://bluenovatechin.github.io/Pulse-Hospital/doctors/dr-naimuddin-kazi.webp
-- Profile: https://bluenovatechin.github.io/Pulse-Hospital/doctors/dr-naimuddin-kazi
+- Photo: https://pulsehospitalmodasa.com/doctors/dr-naimuddin-kazi.webp
+- Profile: https://pulsehospitalmodasa.com/doctors/dr-naimuddin-kazi
 
 ### Dr. Paras H. Patel (ડૉ. પારસ એચ. પટેલ)
 - Qualification: MD (Medicine), GCS Medical College, Ahmedabad
@@ -51,35 +51,35 @@
 - Experience: 12+ Years
 - Treats: Diabetes & Thyroid, Cardiac Care, Hypertension & BP, Stroke & Neuro Recovery, Metabolic Diseases
 - OPD: Mon - Sat (10:00 AM - 01:30 PM & 04:30 PM - 07:30 PM)
-- Photo: https://bluenovatechin.github.io/Pulse-Hospital/doctors/dr-paras-patel.webp
-- Profile: https://bluenovatechin.github.io/Pulse-Hospital/doctors/dr-paras-patel
+- Photo: https://pulsehospitalmodasa.com/doctors/dr-paras-patel.webp
+- Profile: https://pulsehospitalmodasa.com/doctors/dr-paras-patel
 
 ### Dr. Santosh J. Prajapati (ડૉ. સંતોષ જે. પ્રજાપતિ)
 - Qualification: MBBS, DTCD, FICCM, B.J. Medical College, Ahmedabad
 - Role: Chest Physician & Critical Care Specialist
 - Gujarat Medical Council registration: G-0421
-- Experience: 15+ Years
+- Experience: 12+ Years
 - Treats: Pulmonology / Lungs, Bronchoscopy, Asthma & COPD, Sleep Study (Polysomnography)
 - OPD: Mon - Sat (09:00 AM - 01:00 PM & 04:00 PM - 07:00 PM)
-- Photo: https://bluenovatechin.github.io/Pulse-Hospital/doctors/dr-santosh-prajapati.webp
-- Profile: https://bluenovatechin.github.io/Pulse-Hospital/doctors/dr-santosh-prajapati
+- Photo: https://pulsehospitalmodasa.com/doctors/dr-santosh-prajapati.webp
+- Profile: https://pulsehospitalmodasa.com/doctors/dr-santosh-prajapati
 
 ### Dr. Saurabh Goswami (ડૉ. સૌરભ ગોસ્વામી)
 - Qualification: MBBS, MD, DM (Cardiology), B.J. Medical College, Ahmedabad
 - Role: Consultant Interventional Cardiologist
-- Experience: 10+ Years
+- Experience: 14+ Years
 - Treats: Interventional Cardiology, Angiography & Angioplasty, Heart Failure & Arrhythmia, Preventive Heart Care
 - OPD: Mon - Sat (By Appointment & Cardiac Emergency Call)
-- Photo: https://bluenovatechin.github.io/Pulse-Hospital/doctors/dr-saurabh-goswami.webp
-- Profile: https://bluenovatechin.github.io/Pulse-Hospital/doctors/dr-saurabh-goswami
+- Photo: https://pulsehospitalmodasa.com/doctors/dr-saurabh-goswami.webp
+- Profile: https://pulsehospitalmodasa.com/doctors/dr-saurabh-goswami
 
 ### Dr. Pulkit Pandya (ડૉ. પુલકિત પંડ્યા)
 - Role: Resident Medical Officer (Critical Care)
 - Experience: 7+ Years
 - Treats: Trauma Resuscitation, Dialysis Monitoring, Post-Surgical ICU Care
 - OPD: Available 24x7 in Emergency & ICU Rotation
-- Photo: https://bluenovatechin.github.io/Pulse-Hospital/doctors/dr-pulkit-pandya.webp
-- Profile: https://bluenovatechin.github.io/Pulse-Hospital/doctors/dr-pulkit-pandya
+- Photo: https://pulsehospitalmodasa.com/doctors/dr-pulkit-pandya.webp
+- Profile: https://pulsehospitalmodasa.com/doctors/dr-pulkit-pandya
 
 ## Departments and conditions treated
 
@@ -87,55 +87,55 @@
 For patients whose life is at risk and who need round-the-clock monitoring, ventilator support or organ support.
 - Conditions: Sepsis & septic shock, Respiratory failure, Multi-organ failure, Post-surgery ICU care, Severe poisoning
 - Services: Ventilator support, Central monitoring, Bedside dialysis, Isolation ICU
-- Page: https://bluenovatechin.github.io/Pulse-Hospital/departments#critical-care
+- Page: https://pulsehospitalmodasa.com/departments#critical-care
 
 ### General & Internal Medicine
 The starting point for most adult illnesses: diagnosis, long-term disease control and fever care.
 - Conditions: Uncontrolled diabetes, Thyroid disorders, High blood pressure, Dengue with low platelets, Malaria & typhoid, Chikungunya
 - Services: OPD consultation, Lab work-ups, Admission if needed
-- Page: https://bluenovatechin.github.io/Pulse-Hospital/departments#medicine
+- Page: https://pulsehospitalmodasa.com/departments#medicine
 
 ### Heart & Cardio-Metabolic Care
 Emergency and ongoing care for the heart, blood pressure and related metabolic conditions.
 - Conditions: Heart attack, Hypertensive crisis, Heart failure, Cholesterol & metabolic disease, Arrhythmia & valve disorders
 - Services: Consultation with DM Cardiologist, 2D Echo & Doppler, I.C.C.U. (cardiac ICU), Cardiac troponin testing, Angiography guidance
-- Page: https://bluenovatechin.github.io/Pulse-Hospital/departments#cardiac
+- Page: https://pulsehospitalmodasa.com/departments#cardiac
 
 ### Chest & Pulmonology
 Everything to do with the lungs and breathing: from long-term asthma to ICU ventilation.
 - Conditions: Breathlessness, Pneumonia, Fluid in the lungs, Asthma, COPD, Sleep apnoea, Post-COVID lung fibrosis
 - Services: Bronchoscopy, PFT / spirometry, Sleep study, HRCT chest
-- Page: https://bluenovatechin.github.io/Pulse-Hospital/departments#chest
+- Page: https://pulsehospitalmodasa.com/departments#chest
 
 ### Kidney Care & Dialysis
 Diagnosis and treatment of kidney disease, with a dialysis unit that is open around the clock.
 - Conditions: Kidney stones, Kidney swelling, Urinary infection, Acute renal failure
 - Services: Emergency dialysis, Maintenance dialysis, ICU bedside dialysis
-- Page: https://bluenovatechin.github.io/Pulse-Hospital/departments#kidney
+- Page: https://pulsehospitalmodasa.com/departments#kidney
 
 ### Liver & Stomach (Gastro)
 Care for the digestive system and liver, supported by endoscopy.
 - Conditions: Jaundice, Diarrhoea & vomiting, Bowel inflammation, Bleeding in the stomach
 - Services: Endoscopy, Gastroenterology & hepatology, Abdominal CT & sonography
-- Page: https://bluenovatechin.github.io/Pulse-Hospital/departments#gastro
+- Page: https://pulsehospitalmodasa.com/departments#gastro
 
 ### Brain & Stroke Care
 Fast diagnosis and treatment for stroke and other brain emergencies; the in-house CT saves critical minutes.
 - Conditions: Paralysis (stroke), Brain haemorrhage, Fits / seizures, Encephalitis (brain fever)
 - Services: Emergency brain CT, Stroke thrombolysis, Neuro / spine surgery
-- Page: https://bluenovatechin.github.io/Pulse-Hospital/departments#neuro
+- Page: https://pulsehospitalmodasa.com/departments#neuro
 
 ### Emergency, Trauma & Poisoning
 Immediate care for accidents, bites and poisoning. Walk in any time: no appointment needed.
 - Conditions: Road accident injuries, Burns, Electric shock, Heat stroke, Snakebite, Insect bites, Pesticide / drug poisoning
 - Services: 24x7 casualty desk, 24x7 emergency ambulance, Anti-snake venom, Antidote protocols, Trauma surgery
-- Page: https://bluenovatechin.github.io/Pulse-Hospital/departments#emergency
+- Page: https://pulsehospitalmodasa.com/departments#emergency
 
 ### Surgery
 Planned and emergency operations in modular theatres, including keyhole, orthopaedic, spine and jaw surgery.
 - Conditions: Fractures, Abdominal surgery, Hernia & gallbladder, Spine problems, Jaw & dental surgery
 - Services: General surgery, High-risk surgery, Laparoscopic surgery, Orthopaedic surgery with IITV, Neuro & spine surgery, Plastic surgery, Maxillofacial surgery
-- Page: https://bluenovatechin.github.io/Pulse-Hospital/departments#surgery
+- Page: https://pulsehospitalmodasa.com/departments#surgery
 
 ## Facilities
 

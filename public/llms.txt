@@ -9,17 +9,17 @@
 - Emergency, ICU, dialysis, laboratory and pharmacy: open 24 hours, every day
 - OPD: Mon – Sat · 09:00 AM – 01:30 PM & 04:30 PM – 08:00 PM
 - Map: https://maps.google.com/?q=City+Centre+Shamlaji+Road+Modasa+Gujarat
-- Website: https://bluenovatechin.github.io/Pulse-Hospital/
+- Website: https://pulsehospitalmodasa.com/
 
 ## Main pages
-- [Doctors](https://bluenovatechin.github.io/Pulse-Hospital/doctors): 6 doctors with OPD timings
-- [Departments](https://bluenovatechin.github.io/Pulse-Hospital/departments): Critical Care & ICU, General & Internal Medicine, Heart & Cardio-Metabolic Care, Chest & Pulmonology, Kidney Care & Dialysis, Liver & Stomach (Gastro), Brain & Stroke Care, Emergency, Trauma & Poisoning, Surgery
-- [Facilities](https://bluenovatechin.github.io/Pulse-Hospital/facilities): ICU, emergency, dialysis, CT scan, laboratory, operation theatres, rooms and more
-- [Intensive Care Unit (ICU)](https://bluenovatechin.github.io/Pulse-Hospital/facilities/icu): 30-bed comprehensive critical care unit comprising 15 ICCU beds, 7 MICU beds, 7 SICU beds and 1 isolation bed with ventilators and central monitoring.
-- [Emergency & Trauma](https://bluenovatechin.github.io/Pulse-Hospital/facilities/emergency): A casualty desk with an immediate doctor response for accidents, poisoning, snakebite, burns, stroke and high fever.
-- [24x7 Dialysis Unit](https://bluenovatechin.github.io/Pulse-Hospital/facilities/dialysis): Emergency and scheduled haemodialysis, supported by high-grade dialysis machines and a dedicated RO water purification plant.
-- [In-House CT Scan](https://bluenovatechin.github.io/Pulse-Hospital/facilities/ct): Modasa CT Scan Centre on the same premises with high-precision gantry and technician workstation, requiring zero transfer delay.
-- [Book an appointment](https://bluenovatechin.github.io/Pulse-Hospital/book-appointment): choose a doctor, day and time; the request is sent on WhatsApp
-- [Contact and directions](https://bluenovatechin.github.io/Pulse-Hospital/contact)
+- [Doctors](https://pulsehospitalmodasa.com/doctors): 6 doctors with OPD timings
+- [Departments](https://pulsehospitalmodasa.com/departments): Critical Care & ICU, General & Internal Medicine, Heart & Cardio-Metabolic Care, Chest & Pulmonology, Kidney Care & Dialysis, Liver & Stomach (Gastro), Brain & Stroke Care, Emergency, Trauma & Poisoning, Surgery
+- [Facilities](https://pulsehospitalmodasa.com/facilities): ICU, emergency, dialysis, CT scan, laboratory, operation theatres, rooms and more
+- [Intensive Care Unit (ICU)](https://pulsehospitalmodasa.com/facilities/icu): 30-bed comprehensive critical care unit comprising 15 ICCU beds, 7 MICU beds, 7 SICU beds and 1 isolation bed with ventilators and central monitoring.
+- [Emergency & Trauma](https://pulsehospitalmodasa.com/facilities/emergency): A casualty desk with an immediate doctor response for accidents, poisoning, snakebite, burns, stroke and high fever.
+- [24x7 Dialysis Unit](https://pulsehospitalmodasa.com/facilities/dialysis): Emergency and scheduled haemodialysis, supported by high-grade dialysis machines and a dedicated RO water purification plant.
+- [In-House CT Scan](https://pulsehospitalmodasa.com/facilities/ct): Modasa CT Scan Centre on the same premises with high-precision gantry and technician workstation, requiring zero transfer delay.
+- [Book an appointment](https://pulsehospitalmodasa.com/book-appointment): choose a doctor, day and time; the request is sent on WhatsApp
+- [Contact and directions](https://pulsehospitalmodasa.com/contact)
 
-Full details: https://bluenovatechin.github.io/Pulse-Hospital/llms-full.txt
+Full details: https://pulsehospitalmodasa.com/llms-full.txt
