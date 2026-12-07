@@ -33,19 +33,42 @@ export function HeroVideo({ lang = 'en' }) {
     const v = videoRef.current;
     if (!v) return;
     const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
-    const saveData = navigator.connection?.saveData;
+    const conn = navigator.connection;
+    const saveData = conn?.saveData || conn?.effectiveType === '2g' || conn?.effectiveType === 'slow-2g';
     if (reduce || saveData) {
       userPaused.current = true;
-      v.preload = 'metadata';
+      v.preload = 'none';
     }
-    const tryPlay = () => { if (!userPaused.current) v.play().catch(() => {}); };
-    if (typeof IntersectionObserver === 'undefined') { tryPlay(); return; }
+    let ready = false;
+    let visible = false;
+    const tryPlay = () => {
+      if (ready && visible && !userPaused.current) {
+        v.preload = 'metadata';
+        v.play().catch(() => {});
+      }
+    };
+    const startAfterPaint = () => {
+      ready = true;
+      tryPlay();
+    };
+    const idle = window.requestIdleCallback || ((cb) => setTimeout(cb, 1500));
+    const cancelIdle = window.cancelIdleCallback || clearTimeout;
+    const idleId = idle(startAfterPaint, { timeout: 2000 });
+
+    if (typeof IntersectionObserver === 'undefined') {
+      visible = true;
+      return () => cancelIdle(idleId);
+    }
     const io = new IntersectionObserver(([e]) => {
-      if (e.isIntersecting) tryPlay();
+      visible = e.isIntersecting;
+      if (visible) tryPlay();
       else if (!v.paused) v.pause();
     }, { threshold: 0.25 });
     io.observe(v);
-    return () => io.disconnect();
+    return () => {
+      cancelIdle(idleId);
+      io.disconnect();
+    };
   }, []);
 
   // Blurred ambient background: copy the video into a tiny canvas a few
@@ -55,6 +78,7 @@ export function HeroVideo({ lang = 'en' }) {
     const c = canvasRef.current;
     if (!v || !c) return;
     const wide = window.matchMedia?.('(min-width: 700px)');
+    if (!wide?.matches) return;
     const ctx = c.getContext('2d');
     if (!ctx) return;
     const poster = new Image();
@@ -65,7 +89,7 @@ export function HeroVideo({ lang = 'en' }) {
     let last = 0;
     const draw = (now) => {
       raf = requestAnimationFrame(draw);
-      if (!wide?.matches || v.paused || v.readyState < 2 || now - last < 120) return;
+      if (v.paused || v.readyState < 2 || now - last < 120) return;
       last = now;
       ctx.drawImage(v, 0, 0, c.width, c.height);
     };
@@ -108,7 +132,7 @@ export function HeroVideo({ lang = 'en' }) {
           muted
           loop
           playsInline
-          preload="auto"
+          preload="none"
           onTimeUpdate={onTime}
           onPlay={() => setPlaying(true)}
           onPause={() => setPlaying(false)}

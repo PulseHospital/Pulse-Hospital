@@ -154,12 +154,25 @@ export default function App({ url }) {
     return () => timers.forEach(clearTimeout);
   }, [page, param]);
 
-  // Once the browser is idle, fetch the other pages so later clicks switch instantly
+  // After initial load settles, gently prefetch other pages (skip on Save-Data / slow 2G)
   useEffect(() => {
-    const idle = window.requestIdleCallback || ((cb) => setTimeout(cb, 1500));
-    const cancel = window.cancelIdleCallback || clearTimeout;
-    const id = idle(() => PAGE_LOADERS.forEach((preload) => preload().catch(() => { })));
-    return () => cancel(id);
+    const conn = navigator.connection;
+    if (conn?.saveData || conn?.effectiveType === '2g' || conn?.effectiveType === 'slow-2g') return;
+    let timerId = 0;
+    let idleId = 0;
+    const start = () => {
+      timerId = setTimeout(() => {
+        const idle = window.requestIdleCallback || ((cb) => setTimeout(cb, 500));
+        idleId = idle(() => PAGE_LOADERS.forEach((preload) => preload().catch(() => { })));
+      }, 3500);
+    };
+    if (document.readyState === 'complete') start();
+    else window.addEventListener('load', start, { once: true });
+    return () => {
+      window.removeEventListener('load', start);
+      clearTimeout(timerId);
+      if (idleId && window.cancelIdleCallback) window.cancelIdleCallback(idleId);
+    };
   }, []);
 
   // Optional Google Analytics (only with an ID set and the visitor's consent)
