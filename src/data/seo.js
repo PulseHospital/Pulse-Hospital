@@ -224,7 +224,9 @@ function imageObject(src, caption, extra = {}) {
     caption,
     creditText: HOSPITAL_INFO.name,
     copyrightNotice: `© ${HOSPITAL_INFO.name}, Modasa`,
-    creator: { '@id': HOSPITAL_ID },
+    license: `${SITE_URL}terms`,
+    acquireLicensePage: `${SITE_URL}contact`,
+    creator: { '@type': 'Organization', name: HOSPITAL_INFO.name, url: SITE_URL },
     contentLocation: { '@id': HOSPITAL_ID },
     ...extra
   };
