@@ -256,8 +256,11 @@ function hospital() {
     url: SITE_URL,
     logo: {
       '@type': 'ImageObject',
+      '@id': `${SITE_URL}#logo`,
       url: `${SITE_URL}logo-full.png`,
       contentUrl: `${SITE_URL}logo-full.png`,
+      width: 746,
+      height: 162,
       caption: 'Pulse Hospital & I.C.U Logo'
     },
     image: [
@@ -555,6 +558,7 @@ export function seoHead({ page, param }, base = '/') {
     <meta property="og:image:secure_url" content="${ogImgUrl}" />
     <meta property="og:image:type" content="${ogImgType}" />${ogImgSize}
     <meta property="og:image:alt" content="${esc(ogImgAlt)}" />${ogFallback}
+    <meta property="og:logo" content="${SITE_URL}icon-192.png" />
     <meta property="article:modified_time" content="${dateModified}" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${esc(title)}" />
