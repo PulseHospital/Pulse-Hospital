@@ -410,6 +410,7 @@ export function jsonLdFor(page, param) {
   ];
 
   if (page === 'home') {
+    graph[1] = { ...graph[1], primaryImageOfPage: { '@id': `${SITE_URL}#og-image` } };
     graph.push({
       '@type': 'WebSite',
       '@id': `${SITE_URL}#website`,
@@ -453,16 +454,24 @@ export function jsonLdFor(page, param) {
         mainEntity: { '@id': `${SITE_URL}doctors/${d.slug}#physician` },
         ...(d.photo ? { primaryImageOfPage: { '@id': `${SITE_URL}doctors/${d.slug}#portrait` } } : {})
       };
+    } else {
+      graph[1] = { ...graph[1], primaryImageOfPage: { '@id': `${SITE_URL}#og-image` } };
     }
     graph.push(...(d ? [d] : DOCTORS).map(physician));
     graph.push(breadcrumbs([['Home', ''], ['Doctors', 'doctors'], ...(d ? [[d.name, `doctors/${d.slug}`]] : [])]));
   } else if (page === 'facilities') {
     const f = param && getFacility(param);
     const shown = f ? (f.photo && !isRepresentative(f.photo) ? [f] : []) : realFacilityPhotos();
-    if (shown.length) graph[1] = { ...graph[1], image: shown.map((x) => imageObject(x.photo, `${x.name}, Pulse Hospital & I.C.U, Modasa`)) };
+    if (shown.length) {
+      const imgs = shown.map((x) => imageObject(x.photo, `${x.name}, Pulse Hospital & I.C.U, Modasa`));
+      graph[1] = { ...graph[1], image: imgs, primaryImageOfPage: imgs[0] };
+    }
     graph.push(breadcrumbs([['Home', ''], ['Facilities', 'facilities'], ...(f ? [[f.name, `facilities/${f.id}`]] : [])]));
   } else if (page === 'departments') {
     const d = param && getDepartment(param);
+    if (!param && HERO_PHOTO[page]) {
+      graph[1] = { ...graph[1], primaryImageOfPage: imageObject(`photos/gallery-${HERO_PHOTO[page]}.webp`, 'Clinical Departments at Pulse Hospital & I.C.U, Modasa') };
+    }
     graph.push(breadcrumbs([['Home', ''], ['Departments', 'departments'], ...(d ? [[d.title, `departments/${d.id}`]] : [])]));
   } else if (page === 'conditions') {
     const c = param && getCondition(param);
@@ -499,6 +508,8 @@ export function jsonLdFor(page, param) {
           imageObject(g.src, `${g.title}, Pulse Hospital & I.C.U, Modasa`, { alternateName: g.titleGujarati, keywords: g.category })
         )
       };
+    } else if (HERO_PHOTO[page]) {
+      graph[1] = { ...graph[1], primaryImageOfPage: imageObject(`photos/gallery-${HERO_PHOTO[page]}.webp`, `${title.split(' | ')[0]}, Pulse Hospital & I.C.U, Modasa`) };
     }
     const label = title.split(' | ')[0];
     graph.push(breadcrumbs([['Home', ''], [label, pagePath(page, param)]]));
@@ -567,7 +578,8 @@ export function seoHead({ page, param }, base = '/') {
     <meta name="twitter:description" content="${esc(description)}" />
     <meta name="twitter:image" content="${ogImgUrl}" />
     <meta name="twitter:image:alt" content="${esc(ogImgAlt)}" />
-    <meta name="image" content="${ogImgUrl}" />${preload}
+    <meta name="image" content="${ogImgUrl}" />
+    <meta name="thumbnail" content="${ogImgUrl}" />${preload}
     <script type="application/ld+json">${jsonLd}</script>
     <!--seo:end-->`;
 }
